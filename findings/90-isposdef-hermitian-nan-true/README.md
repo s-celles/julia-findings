@@ -1,7 +1,7 @@
 # 90: `isposdef` of a `Symmetric`/`Hermitian` matrix containing `NaN` returns `true` (LAPACK `potrf` does not flag a `NaN` pivot), where the dense, `Diagonal` and generic paths return `false`
 
 - Kind: issue for `JuliaLang/LinearAlgebra.jl`
-- Status: posted ([JuliaLang/LinearAlgebra.jl#1922](https://github.com/JuliaLang/LinearAlgebra.jl/issues/1922))
+- Status: [JuliaLang/LinearAlgebra.jl#1922](https://github.com/JuliaLang/LinearAlgebra.jl/issues/1922) closed by [JuliaLang/LinearAlgebra.jl#1970](https://github.com/JuliaLang/LinearAlgebra.jl/pull/1970) (merged 2026-11-25).
 
 # Body
 

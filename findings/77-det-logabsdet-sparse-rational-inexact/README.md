@@ -1,7 +1,7 @@
 # 77: `det` and `logabsdet` of a square `Rational` sparse matrix lose exactness (routed through UMFPACK/`Float64`); `Rational{BigInt}` throws
 
 - Kind: issue for `JuliaSparse/SparseArrays.jl`
-- Status: posted ([JuliaSparse/SparseArrays.jl#1184](https://github.com/JuliaSparse/SparseArrays.jl/issues/1184))
+- Status: [JuliaSparse/SparseArrays.jl#1184](https://github.com/JuliaSparse/SparseArrays.jl/issues/1184) closed by [JuliaSparse/SparseArrays.jl#1190](https://github.com/JuliaSparse/SparseArrays.jl/pull/1190) (merged 2026-11-22); the documented design retains floating-point factorization for non-triangular rational matrices, not exact determinants.
 
 # Body
 

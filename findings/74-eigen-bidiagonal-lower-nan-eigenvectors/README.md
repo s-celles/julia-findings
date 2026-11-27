@@ -1,7 +1,7 @@
 # 74: `eigen` of a lower `Bidiagonal` returns `NaN` eigenvectors (eigenvalues correct); an integer upper `Bidiagonal` throws `InexactError`
 
 - Kind: issue for `JuliaLang/LinearAlgebra.jl`
-- Status: posted ([JuliaLang/LinearAlgebra.jl#1900](https://github.com/JuliaLang/LinearAlgebra.jl/issues/1900))
+- Status: [JuliaLang/LinearAlgebra.jl#1900](https://github.com/JuliaLang/LinearAlgebra.jl/issues/1900) closed by [JuliaLang/LinearAlgebra.jl#1950](https://github.com/JuliaLang/LinearAlgebra.jl/pull/1950) (merged 2026-11-23), covering both the lower-bidiagonal eigenvectors and integer input.
 
 # Body
 

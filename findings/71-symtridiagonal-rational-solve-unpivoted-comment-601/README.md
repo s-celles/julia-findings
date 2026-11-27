@@ -1,7 +1,7 @@
 # 71: Comment on JuliaLang/LinearAlgebra.jl#601: `\` and `inv` of a `SymTridiagonal` with `Rational` elements use an unpivoted factorization, throwing on an invertible matrix and returning `1//0` on a singular one
 
 - Kind: comment for `JuliaLang/LinearAlgebra.jl#601`
-- Status: posted (comment on [JuliaLang/LinearAlgebra.jl#601](https://github.com/JuliaLang/LinearAlgebra.jl/issues/601#issuecomment-6972835673))
+- Status: posted (comment on [JuliaLang/LinearAlgebra.jl#601](https://github.com/JuliaLang/LinearAlgebra.jl/issues/601#issuecomment-6972835673)); the issue was closed by [JuliaLang/LinearAlgebra.jl#1781](https://github.com/JuliaLang/LinearAlgebra.jl/pull/1781) (merged 2026-11-26). Whether every rational variant in this entry is resolved still requires a targeted check.
 
 # Body
 

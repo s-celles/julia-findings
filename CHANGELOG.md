@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Finding 99 on sparse complex finite differences and signed-zero components.
+
 ### Changed
 
 - site-kit SPEC 0.4 (tag `v0.4.0`): the disclosure page is now

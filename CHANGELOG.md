@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Finding 99 on sparse complex finite differences and signed-zero components.
+- Finding 100 on 180-degree rotations of structured matrices.
 
 ### Changed
 

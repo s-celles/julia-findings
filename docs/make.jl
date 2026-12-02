@@ -426,6 +426,7 @@ makedocs(
         assets = ["assets/site-kit.css", "assets/custom.css", "assets/interactive-tables.js", "assets/viz.js"],
         repolink = "https://github.com/s-celles/julia-findings",
         size_threshold = 2_000_000,
+        size_threshold_warn = 200_000,
         footer = "An individual, non-commercial project, not endorsed by JuliaLang, JuliaHub or the maintainers " *
             "of the packages it examines. Code and data MIT. Written with AI assistance. " *
             DISCLOSURE_SUMMARY * " [Details]($(DISCLOSURE_URL)).",

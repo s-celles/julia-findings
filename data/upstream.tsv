@@ -11,7 +11,7 @@ JuliaLang/LinearAlgebra.jl	1707	issue	closed	2026-09-23	2026-09-28			17	`det(::D
 JuliaLang/LinearAlgebra.jl	1722	pr	open	2026-09-27			JuliaLang/LinearAlgebra.jl#1755	83	Fix structured broadcasts dropping entries of dense arguments
 JuliaLang/LinearAlgebra.jl	1781	pr	merged	2026-10-15	2026-11-26	2026-11-26	JuliaLang/LinearAlgebra.jl#601	71	Add pivoted LDLt factorization of `SymTridiagonal` matrices
 JuliaLang/LinearAlgebra.jl	1784	pr	merged	2026-10-17	2026-10-27	2026-10-27	JuliaLang/LinearAlgebra.jl#1032	67	Simplify the generic Bunch-Kaufman implementation and add right division
-JuliaLang/LinearAlgebra.jl	1865	issue	open	2026-11-14				12	`cumsum` tries to store non-structured results in structured matrix wrappers
+JuliaLang/LinearAlgebra.jl	1865	issue	closed	2026-11-14	2026-12-01			12	`cumsum` tries to store non-structured results in structured matrix wrappers
 JuliaLang/LinearAlgebra.jl	1866	issue	open	2026-11-14				13	`sum(...; dims)` silently overflows narrow integers for banded matrices
 JuliaLang/LinearAlgebra.jl	1867	issue	open	2026-11-14				14	`tr` silently wraps narrow integers depending on matrix storage
 JuliaLang/LinearAlgebra.jl	1870	issue	open	2026-11-14				19	`mul!` into a wider destination wraps in the input type for structured matrices
@@ -73,6 +73,7 @@ JuliaLang/LinearAlgebra.jl	1942	pr	open	2026-11-20			JuliaLang/LinearAlgebra.jl#
 JuliaLang/LinearAlgebra.jl	1950	pr	merged	2026-11-21	2026-11-23	2026-11-23	JuliaLang/LinearAlgebra.jl#1900	74	fix eigvecs of lower bidiagonal matrices
 JuliaLang/LinearAlgebra.jl	1970	pr	merged	2026-11-25	2026-11-25	2026-11-25	JuliaLang/LinearAlgebra.jl#1922	90	Detect NaN pivots in `cholesky` of BLAS matrices
 JuliaLang/LinearAlgebra.jl	1979	pr	merged	2026-11-27	2026-11-27	2026-11-27	JuliaLang/LinearAlgebra.jl#1919	86	Simplify and fix `tri[u/l](::HermOrSym)`
+JuliaSparse/SparseArrays.jl	905	issue	open	2026-09-24				99	Decide how to handle -0.0
 JuliaSparse/SparseArrays.jl	1179	issue	closed	2026-11-17	2026-11-22			70	`\` on a square `Rational` sparse matrix loses exactness (routed through UMFPACK/`Float64`)
 JuliaSparse/SparseArrays.jl	1180	pr	merged	2026-11-18	2026-11-18	2026-11-18	JuliaSparse/SparseArrays.jl#1177	26	Widen integer entries before `abs` in sparse `opnorm`
 JuliaSparse/SparseArrays.jl	1181	pr	merged	2026-11-18	2026-11-18	2026-11-18	JuliaSparse/SparseArrays.jl#1178	27	Convert the adjoint of a `Bool` sparse vector to a `SparseMatrixCSC`

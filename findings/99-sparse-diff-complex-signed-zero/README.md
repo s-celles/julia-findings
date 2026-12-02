@@ -1,7 +1,7 @@
 # 99: Sparse `diff` can change the sign of a complex zero component
 
 - Kind: comment for `JuliaSparse/SparseArrays.jl`
-- Status: not posted; related to [JuliaSparse/SparseArrays.jl#905](https://github.com/JuliaSparse/SparseArrays.jl/issues/905), the open discussion on signed-zero semantics.
+- Status: posted as a [comment on JuliaSparse/SparseArrays.jl#905](https://github.com/JuliaSparse/SparseArrays.jl/issues/905#issuecomment-7360055739) (2026-12-02); the intended signed-zero policy remains under discussion.
 
 # Body
 
